@@ -17,10 +17,6 @@
         </ignoreFiles>
     </projectFiles>
 
-    <disableExtensions>
-        <extension name="redis"/>
-    </disableExtensions>
-
     <plugins>
         <pluginClass class="Psalm\LaravelPlugin\Plugin">
             <experimental value="true"/>
